@@ -1,0 +1,10 @@
+# Ignore everything by default
+*
+
+# Allow repository metadata files
+!.gitignore
+!README.md
+
+# Allow WordPress content only
+!wp-content/
+!wp-content/**

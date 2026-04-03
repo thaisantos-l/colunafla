@@ -1,0 +1,68 @@
+#cdf-widgetized-page-inline {
+	margin: 16px 0 22px;
+}
+
+.cdf-widgetized-admin-wrap.is-hidden {
+	display: none;
+}
+
+.cdf-widgetized-admin-card {
+	padding: 34px 24px;
+	text-align: center;
+	background: #f9fafb;
+	border: 1px solid #dcdcde;
+}
+
+.cdf-widgetized-admin-card__header {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 8px;
+}
+
+.cdf-widgetized-admin-card__header .dashicons {
+	color: #79a83b;
+}
+
+.cdf-widgetized-admin-card__header h3 {
+	margin: 0;
+	font-size: 33px;
+	line-height: 1.2;
+	font-weight: 700;
+	color: #1d2327;
+}
+
+.cdf-widgetized-admin-card p {
+	margin: 0 auto;
+	max-width: 720px;
+	color: #50575e;
+	font-size: 14px;
+	line-height: 1.5;
+}
+
+.cdf-widgetized-admin-card__actions {
+	margin-top: 20px !important;
+}
+
+.cdf-widgetized-admin-card__actions .button.button-hero {
+	min-height: 52px;
+	line-height: 50px;
+	padding: 0 30px;
+	font-size: 22px;
+	font-weight: 400;
+	border-radius: 4px;
+}
+
+@media (max-width: 782px) {
+	.cdf-widgetized-admin-card {
+		padding: 24px 16px;
+	}
+
+	.cdf-widgetized-admin-card__header h3 {
+		font-size: 24px;
+	}
+
+	.cdf-widgetized-admin-card__actions .button.button-hero {
+		font-size: 18px;
+	}
+}
